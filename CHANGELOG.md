@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-11-28: The About page names Sales among the Products
+The sentence on the About page that lists mvdmio's own product line now names all six Products. It adds Sales after Commonplace, linked to the Sales Landing page. Nothing else on the page changed.
+
 ## 2026-11-28: The Privacy Notice says the mvdmio.clients cookie lasts until you close the browser
 The cookie table in section 4 of the Privacy Notice now says the `mvdmio.clients` cookie lasts until you close the browser, where it said 12 hours. What the cookie is for did not change. The effective date of the Privacy Notice is 28 November 2026. No other wording moved.
 
