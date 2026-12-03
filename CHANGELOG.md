@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-03: Compliance lists NEN 7510 and NIS2
+The Compliance Landing page now names NEN 7510 and NIS2 among the Frameworks it sells, in the hero, in section 02 with NEN 7510 at its 2024 edition, and in the FAQ. The pricing table lists NEN 7510 with ISO 14001 and ISO 42001 at €749 a year, and gives NIS2 its own row at €999 a year with $5 of AI credit, apart from the €999 row that includes $10. The page's structured data carries the same names and prices. The FAQ's cost answer now says which Frameworks include $10 of AI credit and which include $5. The homepage framework strip adds both names, and its Compliance fee line adds NIS2 to the €999 Frameworks. The Partners page price list and the Compliance bullet in `llms.txt` list both at their fees. Page titles, headings and descriptions did not change.
+
 ## 2026-11-28: The About page names Sales among the Products
 The sentence on the About page that lists mvdmio's own product line now names all six Products. It adds Sales after Commonplace, linked to the Sales Landing page. Nothing else on the page changed.
 

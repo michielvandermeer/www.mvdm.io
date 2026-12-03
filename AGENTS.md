@@ -374,7 +374,9 @@ EUR `Offer` has a USD `Offer` directly after it, equal in every field but
 price, `valueAddedTaxIncluded`, `billingDuration`, name and `url` are the
 same. Wherever this section says an `Offer` is edited, the EUR `Offer` and its
 USD `Offer` are edited together. Compliance's block holds one EUR `Offer` per band row of
-the table, named by that row's Frameworks, each per Framework. The block
+the table, named by that row's Frameworks, each per Framework. Two band rows,
+and so two `Offer` pairs, share the €999 fee: NIS2 stands apart because its AI
+credit amount differs. A €999 change edits both. The block
 repeats only what the page shows: no ratings, no reviews, and the `Offer`
 (price) entries carry no AI credit amounts. A `FAQPage` answer may name an
 AI credit amount when it equals the visible answer. The homepage block
@@ -383,9 +385,10 @@ Compliance page's block holds one `SoftwareApplication` and one `FAQPage`
 (in a `@graph`); the `FAQPage`'s answers are the same strings as the
 visible answers in the page's `#faq` section, with no markup in them, so
 they carry whatever the visible answer says, including the cost answer's AI
-credit sentence ("$10 or $5, billed in USD"). The FAQ's cost answer repeats
-the Compliance fees and names the frameworks of each fee row, as the matching
-`Offer` does; its billing answer states no fee.
+credit sentences (which Frameworks include $10 and which $5). The FAQ's cost
+answer repeats the Compliance fees and names the frameworks of each fee, grouped
+by fee, not by band row, so NIS2 stands with the other €999 Frameworks there and
+in `llms.txt`'s Compliance bullet; its billing answer states no fee.
 
 The homepage mentions each Product's price **at most once** (Compliance in
 the hero fee line, Translation Tools in its clause tail, the other four on
@@ -444,8 +447,10 @@ total; the SOC 2 page's "another €999" sentence is the one approved exception.
 credit amount edits the `$10` and `$5` row labels of the band table and the
 FAQ cost answer on
 `products/compliance/index.html` (the cost answer exists twice: as visible
-text and as the `FAQPage` answer in the page's JSON-LD block, whose last
-sentence names the amounts). On `products/compliance/iso-27001/` it edits the
+text and as the `FAQPage` answer in the page's JSON-LD block, whose last two
+sentences name which Frameworks include $10 and which $5, as `llms.txt`'s
+Compliance bullet does; a Framework added or moved between fees or credit
+amounts edits them). On `products/compliance/iso-27001/` it edits the
 Pricing and trial section's sentence about included credit and the FAQ cost
 answer, visible and in the JSON-LD. On `products/compliance/iso-42001/` it
 edits the Pricing and trial section's sentence about included credit and the
