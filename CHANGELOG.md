@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-03: The Compliance hero picture's description no longer counts the Frameworks
+A screen reader now announces the picture next to the headline on the Compliance Landing page as "One set of records feeding several frameworks", where it said "eleven frameworks" while the page named thirteen. The description holds no number, so adding a Framework does not make it wrong. Nothing visible on the page changed.
+
 ## 2026-12-03: The Cyber Essentials page names NEN 7510 and NIS2 as linked in the crosswalk
 Section 04 of the Cyber Essentials Framework page now names NEN 7510 and NIS2 beside BIO2 as linked to Cyber Essentials in the crosswalk. Its user access control bullet now shows ISO 27001 A.5.16 and A.5.17 as Equivalent, where it showed Related. Nothing else on the page changed.
 
