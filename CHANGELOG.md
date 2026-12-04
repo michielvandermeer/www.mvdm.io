@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-04: A new page covers Compliance for NEN 7510
+The new Framework page at `/products/compliance/nen-7510/` describes the NEN 7510:2024 catalog in Compliance, its controls for healthcare, the crosswalk, policies, risks and review tasks, and pricing and trial at €749 a year with $10 of AI credit, and answers five questions. Its structured data carries the EUR and USD prices, the questions and a breadcrumb trail. The existing mentions of NEN 7510 in the homepage framework strip, in the hero, section 02 and the pricing table of the Compliance Landing page, and in the Partners page price list now link to it. The "Other frameworks in Compliance" section of the eight other Framework pages adds NEN 7510 and NIS2. The new page and those sections also link to a NIS2 page at `/products/compliance/nis2/`, which this change does not add. The page is listed in `sitemap.xml` and `llms.txt`.
+
 ## 2026-12-03: The Compliance hero picture's description no longer counts the Frameworks
 A screen reader now announces the picture next to the headline on the Compliance Landing page as "One set of records feeding several frameworks", where it said "eleven frameworks" while the page named thirteen. The description holds no number, so adding a Framework does not make it wrong. Nothing visible on the page changed.
 
