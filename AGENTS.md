@@ -36,7 +36,7 @@ step 2 for the check). Don't
 add inline `<script>` blocks to pages; if the site ever needs more
 behavior, extend `site.js`. The one exception is a
 `<script type="application/ld+json">` block: it is inert data, not
-behavior, and the homepage, the About page, the six Landing pages, the nine Compliance
+behavior, and the homepage, the About page, the six Landing pages, the ten Compliance
 Framework pages, the four comparison guides (ISO 27001 vs SOC 2, ISO 42001 vs EU AI Act, ISO 27001 vs GDPR and SOC 2 vs GDPR), the ISO 27001 Statement of Applicability template page, the Dutch page, the Partners page and the ten posts each carry one (see
 **Prices** and "How to add a page" below; the Compliance page's, the
 Framework pages', the comparison guides', the template page's and the Dutch page's blocks also hold a `FAQPage`). Executable inline scripts stay
@@ -70,6 +70,7 @@ products/compliance/iso-9001/index.html    /products/compliance/iso-9001/   (Fra
 products/compliance/iso-14001/index.html   /products/compliance/iso-14001/   (Framework page)
 products/compliance/cyber-essentials/index.html   /products/compliance/cyber-essentials/   (Framework page)
 products/compliance/nen-7510/index.html    /products/compliance/nen-7510/   (Framework page)
+products/compliance/nis2/index.html        /products/compliance/nis2/   (Framework page)
 products/compliance/iso-27001-vs-soc-2/index.html   /products/compliance/iso-27001-vs-soc-2/   (comparison guide, not a Framework page)
 products/compliance/iso-42001-vs-eu-ai-act/index.html   /products/compliance/iso-42001-vs-eu-ai-act/   (comparison guide, not a Framework page)
 products/compliance/iso-27001-vs-gdpr/index.html   /products/compliance/iso-27001-vs-gdpr/   (comparison guide, not a Framework page)
@@ -221,7 +222,7 @@ published, and lists every comment it finds in one run. See
    `products/compliance/eu-ai-act/`, `products/compliance/soc-2/`,
    `products/compliance/gdpr/`, `products/compliance/iso-9001/`,
    `products/compliance/iso-14001/`, `products/compliance/cyber-essentials/`,
-   `products/compliance/nen-7510/`),
+   `products/compliance/nen-7510/`, `products/compliance/nis2/`),
    which holds one EUR `Offer` for its Framework (the GDPR page holds two, one
    each for the EU GDPR and the UK GDPR), each with its USD `Offer` beside it. So does the block of the Dutch page
    (`nl/gemeenten/`), which holds one EUR `Offer` each for BIO2 and the AVG, with a USD `Offer` beside each,
@@ -314,13 +315,11 @@ published, and lists every comment it finds in one run. See
    next in the new page's own sequence after its Pricing and trial section,
    linking every other Framework page and not itself. The Framework pages
    share one order: ISO 27001, SOC 2, GDPR, ISO 9001, ISO 14001, ISO 42001,
-   EU AI Act, Cyber Essentials, NEN 7510. The sibling's list lacks the sibling's own
+   EU AI Act, Cyber Essentials, NEN 7510, NIS2. The sibling's list lacks the sibling's own
    entry, so add it back in its place in that order, and leave out the new
    page's own entry, which would sit last. Every existing Framework page
    gains a link to the new page in that section, at the end of its list,
-   which keeps the order. Every list also ends, after NEN 7510, with a link
-   to `/products/compliance/nis2/`, which has no page here yet. After copying
-   the JSON-LD block from a sibling
+   which keeps the order. After copying the JSON-LD block from a sibling
    Framework page, replace the name and address of the `BreadcrumbList`'s
    item 3 so the trail does not name the sibling; its address equals the new
    page's canonical link.
@@ -439,6 +438,10 @@ It also edits the Framework page `products/compliance/nen-7510/`: its meta descr
 and `og:description` (which state the €749 fee and equal the JSON-LD
 `description`), its Pricing and trial section (which states the €749 fee, and a literal `$749` in its US sentence, which `site.js` does not swap), its FAQ cost
 answer (visible and in the JSON-LD), its US-price FAQ answer (visible and in the JSON-LD; the amount in it is the same literal `$749`) and its `Offer`.
+It also edits the Framework page `products/compliance/nis2/`: its meta description
+and `og:description` (which state the €999 fee and equal the JSON-LD
+`description`), its Pricing and trial section (which states the €999 fee, and a literal `$999` in its US sentence, which `site.js` does not swap), its FAQ cost
+answer (visible and in the JSON-LD), its US-price FAQ answer (visible and in the JSON-LD; the amount in it is the same literal `$999`) and its `Offer`.
 It also edits the comparison guide `products/compliance/iso-27001-vs-soc-2/`
 when the €999 fee changes: its Pricing and trial section states it.
 It also edits the comparison guide `products/compliance/iso-42001-vs-eu-ai-act/`
@@ -475,6 +478,8 @@ section's sentence about included credit and the FAQ cost answer, visible and in
 the JSON-LD. On `products/compliance/cyber-essentials/` it edits the Pricing and trial
 section's sentence about included credit and the FAQ cost answer, visible and in
 the JSON-LD. On `products/compliance/nen-7510/` it edits the Pricing and trial
+section's sentence about included credit and the FAQ cost answer, visible and in
+the JSON-LD. On `products/compliance/nis2/` it edits the Pricing and trial
 section's sentence about included credit and the FAQ cost answer, visible and in
 the JSON-LD. On `products/compliance/iso-27001-vs-gdpr/` it edits the Pricing and trial
 section's sentence about included credit and the last FAQ answer, visible and in

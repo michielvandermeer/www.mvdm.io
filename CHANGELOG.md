@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-04: A new page covers Compliance for NIS2
+The new Framework page at `/products/compliance/nis2/` describes the NIS2 catalog in Compliance, which holds the annex of Commission Implementing Regulation (EU) 2024/2690, what that catalog does not cover, the crosswalk, policies, risks and review tasks, and pricing and trial at €999 a year with $5 of AI credit, and answers five questions. Its structured data carries the EUR and USD prices, the questions and a breadcrumb trail. The existing mentions of NIS2 in the homepage framework strip, in the hero, section 02 and the pricing table of the Compliance Landing page, and in the Partners page price list now link to it, and the NIS2 links the other Framework pages already carried now open a page. The page is listed in `sitemap.xml` and `llms.txt`.
+
 ## 2026-12-04: A new page covers Compliance for NEN 7510
 The new Framework page at `/products/compliance/nen-7510/` describes the NEN 7510:2024 catalog in Compliance, its controls for healthcare, the crosswalk, policies, risks and review tasks, and pricing and trial at €749 a year with $10 of AI credit, and answers five questions. Its structured data carries the EUR and USD prices, the questions and a breadcrumb trail. The existing mentions of NEN 7510 in the homepage framework strip, in the hero, section 02 and the pricing table of the Compliance Landing page, and in the Partners page price list now link to it. The "Other frameworks in Compliance" section of the eight other Framework pages adds NEN 7510 and NIS2. The new page and those sections also link to a NIS2 page at `/products/compliance/nis2/`, which this change does not add. The page is listed in `sitemap.xml` and `llms.txt`.
 
