@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Statistics: Usage Analytics for .NET | mvdmio</title>
-<meta name="description" content="Statistics tracks active users, throughput, and response times from raw request data, hosted by mvdmio at statistics.mvdm.io. No data is sent to Google.">
+<title>Statistics: Raw Usage Data for Websites and Web Apps | mvdmio</title>
+<meta name="description" content="Statistics collects page views, clicks, and requests from your website, web app, and servers, and hands you the raw records to query. No data is sent to Google.">
 <link rel="canonical" href="https://mvdm.io/products/statistics/">
 <meta property="og:title" content="Statistics | mvdmio">
-<meta property="og:description" content="Statistics tracks active users, throughput, and response times from raw request data, hosted by mvdmio at statistics.mvdm.io. No data is sent to Google.">
+<meta property="og:description" content="Statistics collects page views, clicks, and requests from your website, web app, and servers, and hands you the raw records to query. No data is sent to Google.">
 <meta property="og:url" content="https://mvdm.io/products/statistics/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://mvdm.io/assets/share-cards/products/statistics.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="mvdmio Statistics: Know how your app is actually used.">
+<meta property="og:image:alt" content="mvdmio Statistics: Every page view, click, and request, yours to query.">
 <meta property="og:site_name" content="mvdmio">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
@@ -28,7 +28,7 @@
     "name": "mvdmio",
     "url": "https://mvdm.io/"
   },
-  "description": "Statistics tracks active users, throughput, and response times from raw request data, hosted by mvdmio at statistics.mvdm.io. No data is sent to Google.",
+  "description": "Statistics collects page views, clicks, and requests from your website, web app, and servers, and hands you the raw records to query. No data is sent to Google.",
   "applicationCategory": "BusinessApplication",
   "offers": [
     {
@@ -110,9 +110,9 @@
   <section class="wrap hero">
     <div>
       <p class="eyebrow">mvdmio · Statistics</p>
-      <h1>Know how your app is actually used.</h1>
-      <p class="aud">For .NET developers who want usage numbers for their own applications without sending the data to Google.</p>
-      <p class="sub">Statistics is hosted by mvdmio at statistics.mvdm.io and tracks the authenticated requests your applications make. It turns that raw stream into active-user counts, throughput, and response times. It sets no analytics cookie, and no data is sent to Google.</p>
+      <h1>Every page view, click, and request, yours to query.</h1>
+      <p class="aud">For teams that run a website or a signed-in web app and want their raw usage records to query with their own AI agent or load into their own reports, without sending them to Google.</p>
+      <p class="sub">Statistics is hosted by mvdmio at statistics.mvdm.io. It keeps every page view, click, event your app names, and server request as a record of its own, and hands each one back to you. Neither of its scripts sets a cookie, and no data is sent to Google.</p>
       <div class="actions">
         <a class="btn" href="https://statistics.mvdm.io">Get started</a>
         <a class="btn ghost" href="https://demo.mvdm.io/statistics/" data-statistics-conversion="Demo opened">Try the demo</a>
@@ -122,43 +122,130 @@
       <p class="fee" id="price"><span data-currency>€</span>999 / year, excl. <span data-tax>VAT</span>, every project you track. <a href="#pricing">See pricing →</a></p>
     </div>
     <figure class="frame">
-      <svg class="ill" viewBox="0 0 320 220" role="img" aria-label="A dashboard showing daily active user counts as a bar chart">
-        <g font-family="IBM Plex Mono, monospace" font-size="9.5">
-          <text x="16" y="26" fill="#0e3b2e">DAU · last 14 days</text>
-          <g stroke="#dcd8ca"><line x1="16" y1="140" x2="304" y2="140"/></g>
-          <g fill="var(--acc)" opacity=".75">
-            <rect x="20" y="96" width="14" height="44"/><rect x="40" y="110" width="14" height="30"/><rect x="60" y="86" width="14" height="54"/>
-            <rect x="80" y="70" width="14" height="70"/><rect x="100" y="80" width="14" height="60"/><rect x="120" y="60" width="14" height="80"/>
-            <rect x="140" y="50" width="14" height="90"/><rect x="160" y="66" width="14" height="74"/><rect x="180" y="76" width="14" height="64"/>
-            <rect x="200" y="56" width="14" height="84"/><rect x="220" y="46" width="14" height="94"/><rect x="240" y="40" width="14" height="100"/>
-            <rect x="260" y="52" width="14" height="88"/><rect x="280" y="36" width="14" height="104"/>
+      <svg class="ill" viewBox="0 0 320 210" role="img" aria-label="Five raw records of different kinds, one per line, as an export returns them, illustrative">
+        <text x="16" y="26" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#0e3b2e">export · in the order records arrived</text>
+        <g stroke="#dcd8ca"><line x1="16" y1="38" x2="304" y2="38"/></g>
+        <g font-family="IBM Plex Mono, monospace" font-size="8.5">
+          <g fill="#8a9791">
+            <text x="16" y="56">1041</text><text x="16" y="76">1042</text><text x="16" y="96">1043</text><text x="16" y="116">1044</text><text x="16" y="136">1045</text>
+          </g>
+          <g fill="var(--acc)">
+            <text x="48" y="56">page view</text><text x="48" y="76">app view</text><text x="48" y="96">click</text><text x="48" y="116">event</text><text x="48" y="136">request</text>
+          </g>
+          <g fill="#10231c">
+            <text x="112" y="56">/pricing</text><text x="112" y="76">/orders/12</text><text x="112" y="96">Save order</text><text x="112" y="116">Order placed</text><text x="112" y="136">/api/orders</text>
+          </g>
+          <g fill="#47584f">
+            <text x="200" y="56">source: newsletter</text><text x="200" y="76">user_42</text><text x="200" y="96">user_42</text><text x="200" y="116">user_42</text><text x="200" y="136">user_42</text><text x="262" y="136">212 ms</text>
           </g>
         </g>
-        <text x="16" y="160" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#8a9791">illustrative · counts derived from raw requests, not stored metrics</text>
-        <line x1="16" y1="174" x2="304" y2="174" stroke="#dcd8ca"/>
-        <text x="16" y="190" font-family="IBM Plex Mono, monospace" font-size="9" fill="#47584f">group by: tag = application</text>
-        <text x="16" y="206" font-family="IBM Plex Mono, monospace" font-size="9" fill="#8a9791">statistics.mvdm.io</text>
+        <text x="16" y="160" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#8a9791">illustrative</text>
+        <line x1="16" y1="172" x2="304" y2="172" stroke="#dcd8ca"/>
+        <text x="16" y="192" font-family="IBM Plex Mono, monospace" font-size="9" fill="#8a9791">statistics.mvdm.io</text>
       </svg>
-      <figcaption><span>active users</span><span>DAU, WAU, or MAU, your choice</span></figcaption>
+      <figcaption><span>raw records</span><span>one line each, in the order they arrived</span></figcaption>
     </figure>
   </section>
 
   <section class="strip"><div class="wrap strip-inner">
-    <span>Active users</span><span>Throughput</span><span>Response time</span><span>Request log</span>
-    <span>Tag filtering</span><span>Period comparison</span><span>Hosted by mvdmio</span><span>Drop-in client</span>
+    <span>Page views</span><span>App views and clicks</span><span>Named events</span><span>Server requests</span>
+    <span>Raw export</span><span>Export to your bucket</span><span>AI agent access</span><span>Hosted by mvdmio</span>
   </div></section>
 
   <div class="wrap">
-    <section class="section" id="active-users">
-      <div class="clause"><span class="num mono">01</span><h2>Active users, at the interval that matters</h2></div>
+    <section class="section" id="sources">
+      <div class="clause"><span class="num mono">01</span><h2>One record for everything your website, app, and servers send</h2></div>
       <div class="duo">
         <div>
-          <p class="sub">One dashboard covers daily, weekly, and monthly active users over any date range you pick, with no separate metric to configure for each.</p>
+          <p class="sub">Statistics takes records from three places, and one project can take all three.</p>
           <ul class="list">
-            <li>Switch interval between <strong>Day</strong>, <strong>Week</strong>, and <strong>Month</strong> to get DAU, WAU, or MAU from the same underlying request data</li>
-            <li>Monthly buckets align to calendar month boundaries, so a range like "last 30 days" still renders full, correctly-bounded months instead of ragged partial ones</li>
-            <li>Compare the current range against the previous period or the same period last year to see growth or seasonality at a glance</li>
-            <li>Group and filter by any tag your requests carry, such as application, account or feature area, to break down activity by the dimension you care about</li>
+            <li>A public website adds one script tag. It sends a page view for each page someone reads, and a conversion when they do what your site counts as success, such as signing up. It sets no cookie and keeps no visitor identifier. Statistics drops page views from known crawlers and data center addresses.</li>
+            <li>A signed-in web app adds another script tag, or the <code>@mvdmio/statistics</code> npm package. It sends an app view for each page, a click with the element that was clicked, and the events your code names, such as "Order placed". Each one carries the signed-in user's id.</li>
+            <li>A server installs the <code>mvdmio.Statistics.Client</code> NuGet package for .NET, or calls the HTTP API from any language. It sends each authenticated request with its response time and your own tags. It can also send named events, and the names and fields of your users and the customers they work for.</li>
+          </ul>
+        </div>
+        <figure class="frame">
+          <svg class="ill" viewBox="0 0 320 176" role="img" aria-label="A website, a web app, and a server each sending records into one Statistics project, illustrative">
+            <g font-family="IBM Plex Mono, monospace" font-size="9.5" text-anchor="middle">
+              <g fill="#fff" stroke="#dcd8ca">
+                <rect x="16" y="20" width="92" height="34" rx="4"/>
+                <rect x="16" y="73" width="92" height="34" rx="4"/>
+                <rect x="16" y="126" width="92" height="34" rx="4"/>
+              </g>
+              <rect x="212" y="36" width="92" height="108" rx="4" fill="var(--acc)" opacity=".15"/>
+              <g fill="#47584f">
+                <text x="62" y="41">website</text>
+                <text x="62" y="94">web app</text>
+                <text x="62" y="147">server</text>
+              </g>
+              <text x="258" y="94" fill="#0e3b2e">project</text>
+            </g>
+            <g stroke="var(--acc)" stroke-width="1.5" fill="none">
+              <path d="M108 37 H160 V62 H211"/>
+              <path d="M108 90 H211"/>
+              <path d="M108 143 H160 V118 H211"/>
+              <path d="M204 58 L211 62 L204 66"/>
+              <path d="M204 86 L211 90 L204 94"/>
+              <path d="M204 114 L211 118 L204 122"/>
+            </g>
+          </svg>
+          <figcaption><span>three sources</span><span>one project</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="export">
+      <div class="clause"><span class="num mono">02</span><h2>Your records, back out in full</h2></div>
+      <div class="duo rev">
+        <figure class="frame">
+          <svg class="ill" viewBox="0 0 320 176" role="img" aria-label="Records leaving a Statistics project through the REST export, a daily write to your own bucket, and an AI agent, illustrative">
+            <g font-family="IBM Plex Mono, monospace" font-size="9" text-anchor="middle">
+              <rect x="16" y="36" width="92" height="108" rx="4" fill="var(--acc)" opacity=".15"/>
+              <g fill="#fff" stroke="#dcd8ca">
+                <rect x="176" y="20" width="128" height="34" rx="4"/>
+                <rect x="176" y="73" width="128" height="34" rx="4"/>
+                <rect x="176" y="126" width="128" height="34" rx="4"/>
+              </g>
+              <text x="62" y="94" font-size="9.5" fill="#0e3b2e">project</text>
+              <g fill="#47584f">
+                <text x="240" y="41">REST export</text>
+                <text x="240" y="94">your bucket, daily</text>
+                <text x="240" y="147">AI agent (MCP)</text>
+              </g>
+            </g>
+            <g stroke="var(--acc)" stroke-width="1.5" fill="none">
+              <path d="M108 62 H140 V37 H175"/>
+              <path d="M108 90 H175"/>
+              <path d="M108 118 H140 V143 H175"/>
+              <path d="M168 33 L175 37 L168 41"/>
+              <path d="M168 86 L175 90 L168 94"/>
+              <path d="M168 139 L175 143 L168 147"/>
+            </g>
+          </svg>
+          <figcaption><span>three ways out</span><span>the same records</span></figcaption>
+        </figure>
+        <div>
+          <p class="sub">Every record Statistics keeps is yours to take out, in the order it arrived.</p>
+          <ul class="list">
+            <li>The REST export hands back each kind of record as one JSON line per record, up to 10,000 per read, each with a cursor. Your job starts its next read after the last cursor it kept, so it gets every record once, even one sent with an old timestamp.</li>
+            <li>Statistics can also write the export of every project to an S3-compatible bucket or an Azure Blob Storage container that you own, once a day.</li>
+            <li>Your own AI agent connects over MCP (the Model Context Protocol) and reads the same records and reports you see on the pages.</li>
+            <li>Tables on the pages download as CSV.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="numbers">
+      <div class="clause"><span class="num mono">03</span><h2>A few numbers, worked out for you</h2></div>
+      <div class="duo">
+        <div>
+          <p class="sub">Statistics works out the numbers almost every app needs, from the raw records, each time you open a page.</p>
+          <ul class="list">
+            <li>Active users per day, week, or month, counted from everyone signed in to your app or calling your server.</li>
+            <li>Visits and conversions for your website, by source and campaign.</li>
+            <li>Throughput, and response time per path at the 50th, 95th, and 99th percentile.</li>
+            <li>Funnels, paths, retention reports, the Explorer, and dashboards are included too, and they read from the same raw records.</li>
           </ul>
         </div>
         <figure class="frame">
@@ -188,75 +275,15 @@
       </div>
     </section>
 
-    <section class="section" id="throughput-response">
-      <div class="clause"><span class="num mono">02</span><h2>Throughput and response time, by path</h2></div>
-      <div class="duo rev">
-        <figure class="frame">
-          <svg class="ill" viewBox="0 0 320 170" role="img" aria-label="A response-time table with percentile columns beside a throughput line, illustrative">
-            <g font-family="IBM Plex Mono, monospace" font-size="8.5">
-              <rect x="14" y="14" width="292" height="22" rx="4" fill="var(--acc)" opacity=".1"/>
-              <text x="22" y="29" fill="#0e3b2e">PATH</text><text x="180" y="29" fill="#0e3b2e">P50</text><text x="220" y="29" fill="#0e3b2e">P95</text><text x="260" y="29" fill="#0e3b2e">P99</text>
-              <g stroke="#dcd8ca"><line x1="14" y1="36" x2="306" y2="36"/><line x1="14" y1="58" x2="306" y2="58"/><line x1="14" y1="80" x2="306" y2="80"/></g>
-              <text x="22" y="51" fill="#10231c">/api/orders</text><text x="178" y="51" fill="#47584f">42ms</text><text x="216" y="51" fill="#47584f">180ms</text><text x="256" y="51" fill="#47584f">410ms</text>
-              <text x="22" y="73" fill="#10231c">/api/search</text><text x="178" y="73" fill="#47584f">88ms</text><text x="216" y="73" fill="#47584f">240ms</text><text x="256" y="73" fill="#47584f">520ms</text>
-            </g>
-            <line x1="14" y1="96" x2="306" y2="96" stroke="#dcd8ca"/>
-            <g font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#47584f"><text x="14" y="112">requests / min</text></g>
-            <g stroke="var(--acc)" stroke-width="2" fill="none">
-              <path d="M14 150 L54 140 L94 146 L134 120 L174 128 L214 110 L254 118 L294 100"/>
-            </g>
-          </svg>
-          <figcaption><span>throughput &amp; latency</span><span>illustrative figures</span></figcaption>
-        </figure>
-        <div>
-          <p class="sub">Two more views over the same request stream, grouped the same way as active users.</p>
-          <ul class="list">
-            <li>The throughput dashboard shows total requests and average requests per minute per day, so you can see traffic spikes and measure the effect of a release</li>
-            <li>The response time view aggregates requests by normalized path and reports P50, P95, and P99 processing-time percentiles per path</li>
-            <li>Both views support the same tag-based grouping and filtering as active users, so you can look at one application, one account, or one environment without a separate dashboard</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="request-log">
-      <div class="clause"><span class="num mono">03</span><h2>Every request, searchable, and one client to install</h2></div>
-      <div class="duo">
-        <div>
-          <p class="sub">Statistics is built on a single append-only fact: the tracked request. Every dashboard is derived from that stream at query time, so there's no separate metrics pipeline to keep in sync.</p>
-          <ul class="list">
-            <li>The request log lists every tracked request with timestamp, URL, user, and tags, with server-side search, sort, and pagination for ad-hoc debugging</li>
-            <li>Tags are free-form key-value pairs on each request. There's no fixed catalog to maintain, and a tag appears in filters the moment a request in your window carries it</li>
-            <li>Install the <code>mvdmio.Statistics.Client</code> NuGet package and tracking starts automatically: it intercepts authenticated requests, captures user identity and your custom tags, and skips static files and unauthenticated traffic on its own</li>
-          </ul>
-        </div>
-        <figure class="frame">
-          <svg class="ill" viewBox="0 0 320 170" role="img" aria-label="A searchable request log table, illustrative">
-            <rect x="14" y="14" width="292" height="24" rx="4" fill="var(--acc)" opacity=".1"/>
-            <g font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#0e3b2e">
-              <text x="22" y="30">TIME</text><text x="80" y="30">URL</text><text x="200" y="30">USER</text><text x="260" y="30">TAGS</text>
-            </g>
-            <g font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#47584f">
-              <g stroke="#dcd8ca"><line x1="14" y1="42" x2="306" y2="42"/><line x1="14" y1="64" x2="306" y2="64"/><line x1="14" y1="86" x2="306" y2="86"/><line x1="14" y1="108" x2="306" y2="108"/></g>
-              <text x="22" y="56">14:02:11</text><text x="80" y="56">/api/orders</text><text x="200" y="56">user_42</text><text x="260" y="56">prod</text>
-              <text x="22" y="78">14:02:09</text><text x="80" y="78">/api/search</text><text x="200" y="78">user_17</text><text x="260" y="78">prod</text>
-              <text x="22" y="100">14:02:07</text><text x="80" y="100">/dashboard</text><text x="200" y="100">user_42</text><text x="260" y="100">staging</text>
-            </g>
-            <text x="14" y="130" font-family="IBM Plex Mono, monospace" font-size="8" fill="#8a9791">search · sort · paginate, server-side</text>
-          </svg>
-          <figcaption><span>request log</span><span>the one fact everything derives from</span></figcaption>
-        </figure>
-      </div>
-    </section>
-
     <section class="section" id="pricing">
       <div class="ledger">
         <h2>Plain pricing</h2>
         <div class="row"><span>Statistics annual licence</span><span class="dots"></span><span>included</span></div>
-        <div class="row"><span>Active users, throughput &amp; response time dashboards</span><span class="dots"></span><span>included</span></div>
-        <div class="row"><span>Request log &amp; tag-based filtering</span><span class="dots"></span><span>included</span></div>
-        <div class="row"><span>NuGet client</span><span class="dots"></span><span>included</span></div>
-        <div class="row"><span>Tracked applications per project</span><span class="dots"></span><span>unlimited</span></div>
+        <div class="row"><span>Website, web app &amp; server tracking</span><span class="dots"></span><span>included</span></div>
+        <div class="row"><span>REST export, daily bucket export &amp; AI agent access</span><span class="dots"></span><span>included</span></div>
+        <div class="row"><span>Reports and dashboards</span><span class="dots"></span><span>included</span></div>
+        <div class="row"><span>NuGet client, npm package &amp; script tags</span><span class="dots"></span><span>included</span></div>
+        <div class="row"><span>Projects</span><span class="dots"></span><span>unlimited</span></div>
         <div class="row total"><span>Per year, excl. <span data-tax>VAT</span></span><span class="dots"></span><span><span data-currency>€</span>999</span></div>
         <div class="actions">
           <a class="btn" href="https://statistics.mvdm.io">Get started</a>
@@ -268,7 +295,7 @@
 
     <section class="close">
       <h2>Stop guessing how your app is used.</h2>
-      <p class="sub">Install the client, and Statistics starts turning your own request traffic into dashboards you can actually act on.</p>
+      <p class="sub">Add a script tag or install the client, and Statistics starts keeping every page view, click, and request for you to query.</p>
       <div class="actions">
         <a class="btn" href="https://statistics.mvdm.io">Get started</a>
         <a class="btn ghost" href="mailto:michiel@mvdm.io">Contact me</a>
