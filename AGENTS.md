@@ -37,9 +37,9 @@ add inline `<script>` blocks to pages; if the site ever needs more
 behavior, extend `site.js`. The one exception is a
 `<script type="application/ld+json">` block: it is inert data, not
 behavior, and the homepage, the About page, the six Landing pages, the ten Compliance
-Framework pages, the four comparison guides (ISO 27001 vs SOC 2, ISO 42001 vs EU AI Act, ISO 27001 vs GDPR and SOC 2 vs GDPR), the ISO 27001 Statement of Applicability template page, the Dutch page, the Partners page and the ten posts each carry one (see
+Framework pages, the four comparison guides (ISO 27001 vs SOC 2, ISO 42001 vs EU AI Act, ISO 27001 vs GDPR and SOC 2 vs GDPR), the ISO 27001 Statement of Applicability template page, the questionnaire page, the Dutch page, the Partners page and the ten posts each carry one (see
 **Prices** and "How to add a page" below; the Compliance page's, the
-Framework pages', the comparison guides', the template page's and the Dutch page's blocks also hold a `FAQPage`). Executable inline scripts stay
+Framework pages', the comparison guides', the template page's, the questionnaire page's and the Dutch page's blocks also hold a `FAQPage`). Executable inline scripts stay
 forbidden.
 
 The one exception is the Pages deploy workflow
@@ -76,6 +76,7 @@ products/compliance/iso-42001-vs-eu-ai-act/index.html   /products/compliance/iso
 products/compliance/iso-27001-vs-gdpr/index.html   /products/compliance/iso-27001-vs-gdpr/   (comparison guide, not a Framework page)
 products/compliance/soc-2-vs-gdpr/index.html   /products/compliance/soc-2-vs-gdpr/   (comparison guide, not a Framework page)
 products/compliance/iso-27001-statement-of-applicability-template/index.html   /products/compliance/iso-27001-statement-of-applicability-template/   (template page, not a Framework page)
+products/compliance/security-questionnaires/index.html   /products/compliance/security-questionnaires/   (questionnaire page, not a Framework page or Landing page)
 nl/gemeenten/index.html            /nl/gemeenten/   (Dutch page, for gemeenten)
 blog/index.html                    /blog/       (post index)
 posts/<slug>/index.html            /posts/<slug>/       (10 posts)
@@ -203,9 +204,12 @@ published, and lists every comment it finds in one run. See
    and `og:image:alt` uses ": " in place of a dash, because screen readers say
    "vertical bar" for "|". `og:image:alt` is built from the hero `.eyebrow`
    text with " · " replaced by a single space, then ": ", then the `<h1>` text
-   with any markup such as `<em>` removed. The homepage is the one exception:
+   with any markup such as `<em>` removed. Two exceptions. The homepage:
    its `og:image:alt` is its `og:title` with " | " replaced by ": ", because
-   the deploy draws the homepage card from `og:title`. A change to a page's
+   the deploy draws the homepage card from `og:title`. Questionnaire page
+   (`products/compliance/security-questionnaires/`): eyebrow as above, ": ",
+   then page name in `<title>`, not `<h1>`; change to eyebrow or `<title>`
+   updates it. A change to a page's
    `<h1>` or `.eyebrow` updates its `og:image:alt` in the same change.
    The `og:description` mirrors this page's meta
    description, `og:url` its canonical, and its `og:image` path
@@ -234,8 +238,8 @@ published, and lists every comment it finds in one run. See
    page shows it ("SOC 2", "GDPR"), at the page's own canonical address.
    Only the Framework pages, the four comparison guides (ISO 27001 vs
    SOC 2, ISO 42001 vs EU AI Act, ISO 27001 vs GDPR and SOC 2 vs GDPR), the
-   ISO 27001 Statement of Applicability template page (the guides and the template page
-   each hold a `FAQPage` and a
+   ISO 27001 Statement of Applicability template page, the questionnaire page (the guides,
+   the template page and the questionnaire page each hold a `FAQPage` and a
    `BreadcrumbList`, no `Offer`) and the Partners page carry a
    `BreadcrumbList`; the Compliance
    Landing page, the Dutch page and every other page have none. A
@@ -402,7 +406,9 @@ page's JSON-LD block, the FAQ's cost answer (in the visible FAQ and in the
 JSON-LD), the three fee tiers in `llms.txt`'s Compliance bullet, and at most the homepage Flagship line. A change to
 the FAQ's trial answer edits that bullet's trial sentences too. Trial change:
 also edit trial sentence (30 days, no card) under "What you sell", Partners
-page `partners/index.html`. Compliance price change
+page `partners/index.html`. Trial change also edits questionnaire page
+`products/compliance/security-questionnaires/`: section 04 trial sentences,
+trial FAQ answer (visible and JSON-LD). Compliance price change
 also edits the Framework page `products/compliance/iso-27001/`: its meta
 description and `og:description` (which state the €999 fee and equal the
 JSON-LD `description`), its Pricing and trial section (which states the €999 fee), its FAQ cost
@@ -543,6 +549,8 @@ renders, so there is no second list to keep.
 The Privacy Notice's section 7 table restates the transfer safeguard of Stripe, Cloudflare and Sentry from the Data Processing Agreement's section 9 table. A change to one of those safeguards in the Data Processing Agreement edits the same row of the Privacy Notice table in the same change.
 
 A Landing page that names the providers its Product uses restates the Subprocessor list: the providers every Product uses, plus that Product's own subheading. A provider added to, removed from, or moved on the Subprocessor list edits every Landing page sentence, figure label and `llms.txt` bullet that names that Product's providers, in the same change. No Landing page claims a Product adds no vendor.
+
+Questionnaire page `products/compliance/security-questionnaires/` names Hetzner and xAI (section 04; FAQ answer on where questionnaire and records go, visible and JSON-LD). Change to either provider edits it in same change.
 
 Partners page `partners/index.html` repeats these Partner terms
 (`legal/partners/`) rules: Commission rate and what it is calculated on; rate

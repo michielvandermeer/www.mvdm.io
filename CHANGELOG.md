@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-07: A new page covers drafting answers to a security questionnaire in Compliance
+The new page at `/products/compliance/security-questionnaires/` describes how the Compliance AI assistant drafts answers to an uploaded Excel, Word or PDF security questionnaire from your policies and records, what you review yourself, where the AI runs, and the trial and AI credits, and answers nine questions. Its structured data carries the questions and a breadcrumb trail, and no price. The Compliance Landing page's FAQ answer on Vanta and Drata no longer lists AI help with security questionnaires among what they offer, and its AI assistant section has a new list item that links to the page. The page is listed in `sitemap.xml` and `llms.txt`.
+
 ## 2026-12-06: The Statistics page says what Statistics collects and how you get the raw records back
 The Statistics Landing page, the homepage's Statistics card, and the Statistics line in llms.txt now describe Statistics as collecting page views, clicks, named events, and server requests from websites, web apps, and servers, and handing back the raw records through a REST export, a daily export to your own bucket, and MCP. The page is addressed to teams that run a website or a signed-in web app, not only to .NET developers. The price and the trial did not change.
 
