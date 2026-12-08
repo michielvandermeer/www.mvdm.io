@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-08: The Privacy Notice no longer has a section on emailing people who did not sign up
+The Privacy Notice no longer describes emailing people who did not sign up. The section "When I email you without you signing up", the Prospects bullet in section 2, and the matching wording in the opening paragraph, section 3, the HEY paragraph in section 7 and section 8 are gone. Section 8 now says that if you ask me not to email you, I keep only your email address on a list of addresses I must not email, so that I don't email you again. The Changes section is now section 11. The effective date of the Privacy Notice is 8 December 2026.
+
 ## 2026-12-07: A new page covers drafting answers to a security questionnaire in Compliance
 The new page at `/products/compliance/security-questionnaires/` describes how the Compliance AI assistant drafts answers to an uploaded Excel, Word or PDF security questionnaire from your policies and records, what you review yourself, where the AI runs, and the trial and AI credits, and answers nine questions. Its structured data carries the questions and a breadcrumb trail, and no price. The Compliance Landing page's FAQ answer on Vanta and Drata no longer lists AI help with security questionnaires among what they offer, and its AI assistant section has a new list item that links to the page. The page is listed in `sitemap.xml` and `llms.txt`.
 
