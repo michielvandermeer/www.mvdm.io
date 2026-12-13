@@ -546,7 +546,7 @@ confuse it with that step's Share card page list, which is read from
 `sitemap.xml` and is not hand-kept. The pack takes every PDF `legalDocs`
 renders, so there is no second list to keep.
 
-The Privacy Notice's section 7 table restates the transfer safeguard of Stripe, Cloudflare and Sentry from the Data Processing Agreement's section 9 table. A change to one of those safeguards in the Data Processing Agreement edits the same row of the Privacy Notice table in the same change.
+The Privacy Notice's section 7 table restates the transfer safeguard of Stripe, Cloudflare, Sentry and xAI from the Data Processing Agreement's section 9 table. A change to one of those safeguards in the Data Processing Agreement edits the same row of the Privacy Notice table in the same change.
 
 A Landing page that names the providers its Product uses restates the Subprocessor list: the providers every Product uses, plus that Product's own subheading. A provider added to, removed from, or moved on the Subprocessor list edits every Landing page sentence, figure label and `llms.txt` bullet that names that Product's providers, in the same change. No Landing page claims a Product adds no vendor.
 
