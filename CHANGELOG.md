@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-19: The Terms and the Privacy Notice state a minimum age of 18
+The Terms (section 2, "Accounts and users") now say: "You must be 18 or older to register or to use a Product. This applies to every person on an account, including the people you invite." The Privacy Notice (section 2, "What we process as controller") now ends with a paragraph saying that our Products are not meant for anyone under 18, that we do not knowingly process their personal data, and that if you learn that someone under 18 has registered, you can email michiel@mvdm.io and we will delete their personal data. The minimum age is the same for every Product. The effective date of the Terms and the Privacy Notice is 19 December 2026.
+
 ## 2026-12-08: The Privacy Notice no longer has a section on emailing people who did not sign up
 The Privacy Notice no longer describes emailing people who did not sign up. The section "When I email you without you signing up", the Prospects bullet in section 2, and the matching wording in the opening paragraph, section 3, the HEY paragraph in section 7 and section 8 are gone. Section 8 now says that if you ask me not to email you, I keep only your email address on a list of addresses I must not email, so that I don't email you again. The Changes section is now section 11. The effective date of the Privacy Notice is 8 December 2026.
 
