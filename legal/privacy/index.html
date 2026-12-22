@@ -66,7 +66,7 @@
       <header class="page-head">
         <p class="eyebrow mono">mvdm.io &middot; legal</p>
         <h1>Privacy Notice</h1>
-        <p class="sub">Effective <time datetime="2026-12-19">19 December 2026</time>. A later edit replaces this page in place.</p>
+        <p class="sub">Effective <time datetime="2026-12-22">22 December 2026</time>. A later edit replaces this page in place.</p>
         <p class="print-hide"><a class="btn sm" href="/legal/privacy/privacy-notice.pdf">Download PDF</a></p>
       </header>
       <div class="prose">
@@ -137,7 +137,7 @@
 </table>
 
 <h3>Browser storage</h3>
-<p>These items are kept in your browser&rsquo;s local storage, not in a cookie. They are never sent to us.</p>
+<p>These items are kept in your browser&rsquo;s local storage or session storage, not in a cookie. They are never sent to us.</p>
 <table class="legal-table">
   <thead>
     <tr><th scope="col">Item</th><th scope="col">Where</th><th scope="col">What it is for</th><th scope="col">How long it lasts</th></tr>
@@ -146,11 +146,13 @@
     <tr><td><code>mvdmio.&lt;Product&gt;.changelog.seenIdentity</code></td><td>Every Product, and sign-in</td><td>The newest Changelog entry you have seen, so the Changelog badge can show what is new.</td><td>Until you clear your browser&rsquo;s site data</td></tr>
     <tr><td><code>tinymce-url-history</code></td><td>Wherever the text editor appears</td><td>The last five web addresses you entered in the editor&rsquo;s link or image dialog, so you can pick one again.</td><td>Until you clear your browser&rsquo;s site data</td></tr>
     <tr><td><code>tinymce-custom-colors-&lt;picker&gt;</code></td><td>Wherever the text editor appears</td><td>The custom colours you picked in the editor, such as a table&rsquo;s border or background colour, so you can pick one again.</td><td>Until you clear your browser&rsquo;s site data</td></tr>
+    <tr><td><code>form-dirty-before-submit:&lt;form&gt;</code></td><td>Some forms that load a new page when you send them, such as sign-in</td><td>Whether the form held unsaved changes when you sent it. A form that asks before you leave with unsaved changes uses this to keep asking if the page comes back with errors.</td><td>Until that form is shown again, or you close the tab</td></tr>
+    <tr><td><code>dynamic-table-list-top:&lt;list&gt;</code></td><td>Wherever a list has pages or sortable columns</td><td>The address of the page and the page number and sort order you chose, so the top of the list is back in view after you turn a page or sort.</td><td>Until the list has loaded again, or you close the tab</td></tr>
   </tbody>
 </table>
 
 <p>When you pay, you leave mvdm.io for Stripe&rsquo;s own checkout pages. Cookies there are Stripe&rsquo;s, under Stripe&rsquo;s privacy policy.</p>
-<p>We do not show a cookie consent banner. The cookies needed for the service are required for what you ask us to do, so you cannot decline them. The cookies for choices you make, and the browser storage, only remember what you chose, on your own device.</p>
+<p>We do not show a cookie consent banner. The cookies needed for the service are required for what you ask us to do, so you cannot decline them. The cookies for choices you make only remember what you chose. Browser storage stays on your own device and is only used to make the pages work.</p>
 
 <h2>5. Analytics</h2>
 <p>mvdm.io Statistics captures <strong>first-party request analytics</strong> for the other applications: the signed-in user&rsquo;s name, or their email address where no name is available; the full URL requested, including its query string; timing; and tags. This means your email address can end up standing in for your name in that record. mvdm.io Commonplace sends nothing to Statistics. This is our own instrumentation, not a third-party advertising tracker.</p>

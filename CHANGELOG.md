@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-22: The Privacy Notice names the two items the Products keep in session storage
+The Browser storage table in section 4 of the Privacy Notice, "Cookies and browser storage", now also lists `form-dirty-before-submit:<form>`, which records whether a form held unsaved changes when you sent it, and `dynamic-table-list-top:<list>`, which keeps the address of the page and the page number and sort order you chose for a list. The sentence above the table now says the items are kept in your browser's local storage or session storage. The paragraph about the cookie consent banner now says that the cookies for choices you make only remember what you chose, and that browser storage stays on your own device and is only used to make the pages work. The effective date of the Privacy Notice is 22 December 2026.
+
 ## 2026-12-19: The Terms and the Privacy Notice state a minimum age of 18
 The Terms (section 2, "Accounts and users") now say: "You must be 18 or older to register or to use a Product. This applies to every person on an account, including the people you invite." The Privacy Notice (section 2, "What we process as controller") now ends with a paragraph saying that our Products are not meant for anyone under 18, that we do not knowingly process their personal data, and that if you learn that someone under 18 has registered, you can email michiel@mvdm.io and we will delete their personal data. The minimum age is the same for every Product. The effective date of the Terms and the Privacy Notice is 19 December 2026.
 
