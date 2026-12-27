@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-28: The ISO 27001 page has a section on risk management
+The Framework page at `/products/compliance/iso-27001/` now has a section 02, "ISO 27001 risk management in Compliance", directly after section 01. It says which ISO 27001 clauses cover risk assessment and risk treatment, how a risk gets an inherent and a residual score, what you can record and link on a risk, which statuses a risk has, and when it is due for review. It replaces the paragraph on the 5×5 matrix in section 01, and the later sections are now numbered 03 to 08.
+
 ## 2026-12-19: The Terms and the Privacy Notice state a minimum age of 18
 The Terms (section 2, "Accounts and users") now say: "You must be 18 or older to register or to use a Product. This applies to every person on an account, including the people you invite." The Privacy Notice (section 2, "What we process as controller") now ends with a paragraph saying that our Products are not meant for anyone under 18, that we do not knowingly process their personal data, and that if you learn that someone under 18 has registered, you can email michiel@mvdm.io and we will delete their personal data. The minimum age is the same for every Product. The effective date of the Terms and the Privacy Notice is 19 December 2026.
 
