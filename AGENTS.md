@@ -598,9 +598,11 @@ for why the pictures are deploy-time output rather than committed files.
 
 The card's elements use their own `share-card-*` class names and never one of
 `site.css`'s: a class such as `.card` or `.eyebrow` brings a whole page
-component's styles with it. The inline script writes the headline as HTML,
-which is safe because the deploy takes it from the site's own pages and never
-from a reader.
+component's styles with it. The template is published with the site, so anyone
+can open it with a query string of their own: the inline script writes the
+headline as text, and `<em>` is the only markup it draws. The deploy passes an
+`<h1>`'s `<em>` through and reduces any other markup in it to its text. Never
+write a query string value into the page as HTML.
 
 ## Sales Form consent text
 

@@ -111,10 +111,14 @@
     document.getElementById('eyebrow').textContent = eyebrow;
 
     var h1 = document.getElementById('headline');
-    h1.innerHTML = headline;
+    headline.split(/<\/?em>/).forEach(function (text, i) {
+      var isEmphasis = i % 2 === 1;
+      var part = isEmphasis ? document.createElement('em') : document.createTextNode('');
+      part.textContent = text;
+      h1.appendChild(part);
+    });
 
-    var plain = headline.replace(/<[^>]+>/g, '');
-    var len = plain.length;
+    var len = h1.textContent.length;
     var size = len <= 20 ? 96 : len <= 35 ? 82 : len <= 50 ? 70 : len <= 65 ? 58 : 50;
     h1.style.fontSize = size + 'px';
 
