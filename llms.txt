@@ -30,6 +30,7 @@
 - Statistics demo (https://demo.mvdm.io/statistics): a public demo of Statistics with fictional data for a made-up company. No login is needed.
 - [Commonplace](https://mvdm.io/products/commonplace/): a personal place for a journal, books, quotes, notes, contacts and reminders, on an annual licence.
 - [Sales](https://mvdm.io/products/sales/): collects Leads from Forms you paste into any website, keeps each Lead's UTM campaign, exports Leads and erases them on request, hosted in the EU, on an annual licence.
+- [Pricing](https://mvdm.io/pricing/): yearly prices for all six products, and Compliance's framework fees.
 
 ## Company
 

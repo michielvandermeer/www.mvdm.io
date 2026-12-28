@@ -59,6 +59,7 @@ Every URL is a directory containing an `index.html`, so links never carry a
 
 ```
 index.html                         /            (homepage)
+pricing/index.html                 /pricing/    (yearly prices for all six Products)
 404.html                           served for unmatched paths
 products/<name>/index.html         /products/<name>/   (6 Product Landing pages)
 products/compliance/iso-27001/index.html   /products/compliance/iso-27001/   (Framework page)
@@ -403,7 +404,7 @@ their cards). Prices are hand-written against what's actually configured
 in Stripe; there is no page-load fetch and no sync. A later Compliance
 price change edits the hero, the band table, the matching `Offer` in the
 page's JSON-LD block, the FAQ's cost answer (in the visible FAQ and in the
-JSON-LD), the three fee tiers in `llms.txt`'s Compliance bullet, and at most the homepage Flagship line. A change to
+JSON-LD), the three fee tiers in `llms.txt`'s Compliance bullet, the fee rows on `pricing/index.html`, and at most the homepage Flagship line. A change to
 the FAQ's trial answer edits that bullet's trial sentences too. Trial change:
 also edit trial sentence (30 days, no card) under "What you sell", Partners
 page `partners/index.html`. Trial change also edits questionnaire page
@@ -495,11 +496,11 @@ the JSON-LD. On `nl/gemeenten/` it edits the "Wat het
 kost" section's credit sentence and the FAQ assistant answer, visible and in
 the JSON-LD. It also edits the `$10` and `$5` amounts in `llms.txt`'s Compliance bullet. The `Offer` entries need no edit for it
 (the JSON-LD paragraph says they carry no AI credit amounts). A later change to another Product edits its hero price line (and the ledger total
-row), that page's JSON-LD block, and at most one line on the homepage.
+row), that page's JSON-LD block, that Product's row on `pricing/index.html`, and at most one line on the homepage.
 
 €999, €749 or €199 fee change also edits Partners page price list under "What
-you sell". List names each tier's Frameworks, so Framework added, removed or
-moved between tiers edits it too. €999 change also edits worked example under
+you sell" and the matching fee row on `pricing/index.html`. List names each tier's Frameworks, so Framework added, removed or
+moved between tiers edits both. €999 change also edits worked example under
 "What you earn" (€999 fee, €199.80 Commission) and same two amounts in page's
 "Short Dutch note" section (Commission written `€199,80` there). €749 or €199
 change: price list only. €199.80 = Commission rate times €999 fee; change to

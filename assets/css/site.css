@@ -106,7 +106,7 @@ button { font: inherit; cursor: pointer; }
   --ink-soft: #47584f;
   --pine: #0e3b2e;
   --pine-deep: #0b3227;
-  --emerald: #0a8754;
+  --emerald: #0a8050;
   --hairline: #ddd8ca;
 
   /* per-product accents — the registry below maps a Landing page to one */
@@ -193,7 +193,7 @@ main { flex: 1; }
   display: flex;
   align-items: center;
   gap: 28px;
-  padding: 20px 0;
+  padding-block: 20px;
 }
 .wordmark {
   font-family: 'Source Serif 4', serif;
@@ -272,7 +272,7 @@ main { flex: 1; }
   flex-wrap: wrap;
   justify-content: flex-end;
   gap: 8px 22px;
-  padding: 8px 0;
+  padding-block: 8px;
 }
 .site-util a {
   font-family: 'IBM Plex Mono', monospace;
@@ -282,6 +282,8 @@ main { flex: 1; }
   text-decoration: none;
   color: var(--ink-soft);
   border-radius: 4px;
+  display: inline-block;
+  padding: 3px 0;
 }
 .site-util a:hover { color: var(--ink); }
 
@@ -290,7 +292,7 @@ main { flex: 1; }
   display: grid;
   grid-template-columns: 1.05fr .95fr;
   gap: 56px;
-  padding: 84px 0 72px;
+  padding-block: 84px 72px;
   align-items: center;
 }
 .hero-single { grid-template-columns: 1fr; }
@@ -466,6 +468,12 @@ main { flex: 1; }
   margin: 0 auto;
 }
 .ledger h2 { font-size: 28px; margin-bottom: 18px; text-align: center; }
+.ledger + .ledger { margin-top: 40px; }
+.pricing .ledger:last-child { margin-bottom: 88px; }
+.pricing .ledger .row { flex-wrap: wrap; row-gap: 6px; }
+.pricing .ledger .row .dots { display: none; }
+.pricing .ledger .row > span:first-child { flex: 1 1 18em; }
+.pricing .ledger .row > span:last-child { margin-left: auto; }
 .ledger .row {
   display: flex;
   align-items: baseline;
@@ -516,7 +524,7 @@ main { flex: 1; }
   gap: 8px;
   align-items: flex-start;
 }
-.site-footer a { color: var(--ink-soft); }
+.site-footer a { color: var(--ink-soft); display: inline-block; padding: 4px 0; }
 .site-footer a:hover { color: var(--ink); }
 .site-footer .wordmark { font-size: 16px; }
 .foot-id,
@@ -681,8 +689,9 @@ main { flex: 1; }
 }
 
 @media (max-width: 480px) {
-  .wrap { padding: 0 20px; }
-  .hero { padding: 48px 0 56px; }
+  .wrap { padding-inline: 20px; }
+  .site-nav-inner { padding-block: 12px; }
+  .hero { padding-block: 48px 56px; }
   .section { padding: 56px 0 0; }
   .blog-list time { width: auto; }
   .ledger { padding: 28px 20px; }
@@ -801,8 +810,8 @@ main { flex: 1; }
 .tile-img { aspect-ratio: 16 / 9; overflow: hidden; background: var(--paper); }
 .tile-img img { width: 100%; height: 100%; object-fit: cover; }
 .tile-body { padding: 22px 24px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
-.tile h3 { font-size: 20px; }
-.tile h3 a { color: inherit; text-decoration: none; }
+.tile h2 { font-size: 20px; }
+.tile h2 a { color: inherit; text-decoration: none; }
 .tile p { font-size: 15px; color: var(--ink-soft); flex: 1; margin: 0; }
 .tile .card-buttons { margin-top: 4px; }
 
