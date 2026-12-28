@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-28: The Privacy Notice lists the item a list keeps in session storage
+The "Browser storage" table in section 4 of the Privacy Notice has a new row for `dynamic-table-list-top:<list>`, which every Product and sign-in set after you go to another page of a list, or sort it by a column heading, so the new rows start in view. It holds the page's path, and the list's page number and sort order, until the list next loads, and at most until you close the tab. The sentence above the table now says these items are kept in your browser's local storage or session storage, and the last sentence of section 4 now says the cookies for choices you make, and the browser storage, only remember what you chose, saw, or did on a page. The effective date of the Privacy Notice is 28 December 2026.
+
 ## 2026-12-28: The ISO 27001 page has a section on risk management
 The Framework page at `/products/compliance/iso-27001/` now has a section 02, "ISO 27001 risk management in Compliance", directly after section 01. It says which ISO 27001 clauses cover risk assessment and risk treatment, how a risk gets an inherent and a residual score, what you can record and link on a risk, which statuses a risk has, and when it is due for review. It replaces the paragraph on the 5×5 matrix in section 01, and the later sections are now numbered 03 to 08.
 
