@@ -445,8 +445,13 @@ jobs:
               let { headline, eyebrow, product } = await page.evaluate(() => {
                 const h1 = document.querySelector("h1");
                 const eyebrowEl = document.querySelector(".eyebrow");
+                // The template draws the headline as text and knows only
+                // <em>, so an entity such as &amp; must arrive decoded.
+                const headlineParts = [...(h1 ? h1.childNodes : [])].map((node) =>
+                  node.nodeName === "EM" ? `<em>${node.textContent}</em>` : node.textContent,
+                );
                 return {
-                  headline: h1 ? h1.innerHTML.trim() : "",
+                  headline: headlineParts.join("").trim(),
                   eyebrow: eyebrowEl ? eyebrowEl.textContent.trim() : "",
                   product: document.documentElement.getAttribute("data-product") || "",
                 };

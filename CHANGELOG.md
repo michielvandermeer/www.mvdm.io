@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-28: The share card template no longer runs code from its own link
+The template at `/assets/share-card.html`, which the deploy uses to draw each page's share picture, wrote the headline in its link into the page as HTML, so a crafted link could run script on mvdm.io. It now draws the headline as text, and emphasis is the only markup it knows. The deploy hands it headlines in that form. Every share picture looks the same as before.
+
 ## 2026-12-28: A pricing page lists every product price, and phone and accessibility faults are fixed
 The new page at `/pricing/` lists the yearly price of each of the six products, with Compliance's three framework fees and the frameworks at each fee. The homepage links to it. The page is listed in `sitemap.xml` and `llms.txt`.
 
