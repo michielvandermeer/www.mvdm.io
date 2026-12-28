@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-28: The Privacy Notice lists Commonplace's stored No connection screen
+The "Browser storage" table in section 4 of the Privacy Notice has a new row, after the row for `form-dirty-before-submit:<form>`, for `offline-screen`, a copy mvdm.io Commonplace keeps of its No connection screen with its styling and script. A background script that Commonplace registers in your browser shows the copy when Commonplace cannot be reached. The copy holds nothing from your account, and lasts until you clear your browser's site data. The sentence above the table now reads: "These items are kept in your browser’s local storage, session storage, or cache storage, not in a cookie. They are never sent to us." The rest of the Privacy Notice is unchanged. The effective date of the Privacy Notice is 28 December 2026.
+
 ## 2026-12-28: The Privacy Notice lists the unsaved-form item and rewords the list-top row
 The "Browser storage" table in section 4 of the Privacy Notice has a new row, after the row for `dynamic-table-list-top:<list>`, for `form-dirty-before-submit:<form>`, which some forms that load a new page when you send them, such as sign-in, set to record whether the form held unsaved changes when you sent it. A form that asks before you leave with unsaved changes uses this to keep asking if the page comes back with errors. It lasts until that form is shown again, or you close the tab. In the row for `dynamic-table-list-top:<list>`, the first sentence of "What it is for" now reads: "Keeps the top of the list in view after you go to another page of a list or sort it by a column heading." The rest of the Privacy Notice is unchanged. The effective date of the Privacy Notice is 28 December 2026.
 
