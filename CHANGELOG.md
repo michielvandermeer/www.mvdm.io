@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-28: A pricing page lists every product price, and phone and accessibility faults are fixed
+The new page at `/pricing/` lists the yearly price of each of the six products, with Compliance's three framework fees and the frameworks at each fee. The homepage links to it. The page is listed in `sitemap.xml` and `llms.txt`.
+
+On phones and tablets, the header and the top section keep the same side space as the rest of the page. On a computer they line up with the sections below. Green labels are darker, so they clear the contrast minimum. The links in the top bar and the footer are taller, so they are easier to tap. The legal index, the resume index, the open-source page and one post no longer skip a heading level. Two code blocks in one post can be scrolled from the keyboard.
+
 ## 2026-12-28: The Privacy Notice says the browser storage also keeps copies of Recipes you opened
 The last sentence of section 4 of the Privacy Notice now reads: "It is only used to remember what you chose, saw, or did on a page, or to keep Commonplace’s No connection screen and copies of Recipes you opened for when you lose your connection." In the row for `offline-recipes` in the "Browser storage" table, "your remarks on them" now reads "the remarks on them". The rest of the Privacy Notice is unchanged. The effective date of the Privacy Notice is 28 December 2026.
 
