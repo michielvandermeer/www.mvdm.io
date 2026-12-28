@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-28: The Privacy Notice lists the unsaved-form item and rewords the list-top row
+The "Browser storage" table in section 4 of the Privacy Notice has a new row, after the row for `dynamic-table-list-top:<list>`, for `form-dirty-before-submit:<form>`, which some forms that load a new page when you send them, such as sign-in, set to record whether the form held unsaved changes when you sent it. A form that asks before you leave with unsaved changes uses this to keep asking if the page comes back with errors. It lasts until that form is shown again, or you close the tab. In the row for `dynamic-table-list-top:<list>`, the first sentence of "What it is for" now reads: "Keeps the top of the list in view after you go to another page of a list or sort it by a column heading." The rest of the Privacy Notice is unchanged. The effective date of the Privacy Notice is 28 December 2026.
+
 ## 2026-12-28: The Privacy Notice lists the item a list keeps in session storage
 The "Browser storage" table in section 4 of the Privacy Notice has a new row for `dynamic-table-list-top:<list>`, which every Product and sign-in set after you go to another page of a list, or sort it by a column heading, so the new rows start in view. It holds the page's path, and the list's page number and sort order, until the list next loads, and at most until you close the tab. The sentence above the table now says these items are kept in your browser's local storage or session storage, and the last sentence of section 4 now says the cookies for choices you make, and the browser storage, only remember what you chose, saw, or did on a page. The effective date of the Privacy Notice is 28 December 2026.
 
