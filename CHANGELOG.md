@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-28: The Data Processing Agreement names messages, files and voice sent to xAI
+Section 10 of the Data Processing Agreement, in its first paragraph, now says the AI features send relevant content, such as messages, files, and voice, to xAI so those features can run. The rest of the agreement is unchanged. The effective date of the Data Processing Agreement is 28 December 2026.
+
 ## 2026-12-28: The share card template no longer runs code from its own link
 The template at `/assets/share-card.html`, which the deploy uses to draw each page's share picture, wrote the headline in its link into the page as HTML, so a crafted link could run script on mvdm.io. It now draws the headline as text, and emphasis is the only markup it knows. The deploy hands it headlines in that form. Every share picture looks the same as before.
 
