@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-29: A page for ISO 27001 consultants who work with several clients
+The new page at `/products/compliance/for-consultants/` explains how a consultant runs several clients in Compliance, with one account per client, what each client pays and what a Partner earns, with an example for 5, 10 and 15 clients on ISO 27001. The "This is also for consultancies" section of the Partners page links to it. The page is listed in `sitemap.xml` and `llms.txt`.
+
 ## 2026-12-29: The ISO 27001 Statement of Applicability template downloads without an email address
 The template page now offers the Excel file and the CSV as direct downloads, and each download is counted in Statistics. The email form stays, and is now only for an email when the template changes. The page also shows a worked example of eight Annex A controls for a fictional small SaaS company. The "How to use" sheet of the Excel file links to the public demo and to the 30 day trial.
 
