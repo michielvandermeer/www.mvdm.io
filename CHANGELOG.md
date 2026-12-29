@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-29: The Compliance page and llms.txt give the MCP server URL
+The "Use Compliance from your own AI" section of `/products/compliance/` and the matching line in `llms.txt` now state that the MCP server URL is `https://compliance.mvdm.io/mcp`. The link to the setup guides stays as it was.
+
 ## 2026-12-29: A page for ISO 27001 consultants who work with several clients
 The new page at `/products/compliance/for-consultants/` explains how a consultant runs several clients in Compliance, with one account per client, what each client pays and what a Partner earns, with an example for 5, 10 and 15 clients on ISO 27001. The "This is also for consultancies" section of the Partners page links to it. The page is listed in `sitemap.xml` and `llms.txt`.
 
