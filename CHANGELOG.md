@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-29: The Privacy Notice's cookie and storage tables are readable on a phone
+On a screen 700 px wide or narrower, each row of the three tables in section 4 of the Privacy Notice now shows as one block: the name on its own line, then "Where", "What it is for" and "How long it lasts", each under its own heading. Wider screens and the PDF keep four columns. At every width, a name now breaks only after a dot, a colon or a hyphen, not in the middle of a word. The wording and the effective date of the Privacy Notice are unchanged.
+
 ## 2026-12-29: The Compliance page and llms.txt give the MCP server URL
 The "Use Compliance from your own AI" section of `/products/compliance/` and the matching line in `llms.txt` now state that the MCP server URL is `https://compliance.mvdm.io/mcp`. The link to the setup guides stays as it was.
 

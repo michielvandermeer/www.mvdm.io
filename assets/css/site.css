@@ -766,7 +766,7 @@ main { flex: 1; }
   vertical-align: top;
   overflow-wrap: break-word;
 }
-.legal-table th {
+.legal-table th, .storage-table td::before {
   font-family: 'IBM Plex Mono', monospace;
   font-size: 12px;
   letter-spacing: .04em;
@@ -775,18 +775,31 @@ main { flex: 1; }
 }
 .legal-table td { color: var(--ink-soft); }
 .legal-table code { overflow-wrap: anywhere; }
+/* a column is never narrower than the longest part of a name, so names break only at <wbr> and hyphens */
+.storage-table code { overflow-wrap: break-word; }
 /* after the base rules, so the narrow values win */
 @media (max-width: 480px) {
   .legal-table { font-size: 14px; }
   .legal-table th, .legal-table td { padding: 8px 10px 8px 0; }
-  .legal-table th { font-size: 11px; letter-spacing: .02em; }
+  .legal-table th, .storage-table td::before { font-size: 11px; letter-spacing: .02em; }
 }
 /* 320px: the widest heading word sets a column's minimum, so shrink the type
    rather than let words break mid-letter */
 @media (max-width: 360px) {
   .legal-table { font-size: 13px; }
   .legal-table th, .legal-table td { padding-right: 4px; }
-  .legal-table th { font-size: 10px; letter-spacing: 0; }
+  .legal-table th, .storage-table td::before { font-size: 10px; letter-spacing: 0; }
+}
+/* cookie and storage rows stack on a phone; screen only, so the PDF keeps its columns */
+@media screen and (max-width: 700px) {
+  .storage-table tbody, .storage-table tr, .storage-table td { display: block; }
+  .storage-table thead { display: none; }
+  .storage-table tr { padding: 6px 0; border-bottom: 1px solid var(--hairline); }
+  .storage-table td { padding: 4px 0; border-bottom: none; }
+  .storage-table td::before { display: block; font-weight: bold; }
+  .storage-table td:nth-child(2)::before { content: "Where"; }
+  .storage-table td:nth-child(3)::before { content: "What it is for"; }
+  .storage-table td:nth-child(4)::before { content: "How long it lasts"; }
 }
 
 /* ---------- wide table and downloads on a resource page ---------- */

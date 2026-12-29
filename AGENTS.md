@@ -163,7 +163,11 @@ page links it, nothing else. It carries the "Boardroom" design system:
   on a wrapper that is not a link — do not put `.foot-sep` on a link),
   `.table-scroll` (keyboard-focusable wrapper that scrolls a wide
   `.legal-table` sideways), `.subhead` (subheading inside a clause
-  section).
+  section), `.storage-table` (beside `.legal-table`, Privacy Notice section 4
+  tables only; 700px and below, screen only, each row stacks and `site.css`
+  writes the headings of columns 2–4. New name in column 1: `<wbr>` after each
+  `.` and `:` with text after it, not after a leading dot. Renamed section 4
+  column heading: rename in `site.css` too).
 - The site is light-only: no dark mode, no theme toggle, and no
   `prefers-color-scheme: dark` overrides — don't add any.
 - Reduced motion: any animation/transition must be guarded so
