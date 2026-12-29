@@ -77,6 +77,8 @@ products/compliance/iso-42001-vs-eu-ai-act/index.html   /products/compliance/iso
 products/compliance/iso-27001-vs-gdpr/index.html   /products/compliance/iso-27001-vs-gdpr/   (comparison guide, not a Framework page)
 products/compliance/soc-2-vs-gdpr/index.html   /products/compliance/soc-2-vs-gdpr/   (comparison guide, not a Framework page)
 products/compliance/iso-27001-statement-of-applicability-template/index.html   /products/compliance/iso-27001-statement-of-applicability-template/   (template page, not a Framework page)
+products/compliance/iso-27001-statement-of-applicability-template/iso-27001-soa-template.xlsx   template page's download
+products/compliance/iso-27001-statement-of-applicability-template/iso-27001-soa-template.csv    template page's download
 products/compliance/security-questionnaires/index.html   /products/compliance/security-questionnaires/   (questionnaire page, not a Framework page or Landing page)
 nl/gemeenten/index.html            /nl/gemeenten/   (Dutch page, for gemeenten)
 blog/index.html                    /blog/       (post index)
@@ -157,7 +159,10 @@ page links it, nothing else. It carries the "Boardroom" design system:
   button), `.site-util` / `.site-util-inner` (header upper row: Open
   source, Blog, About, Resume), `.foot-inner` / `.foot-id` / `.foot-legal`
   / `.foot-sep` (two-line footer; spaced dashes are `.foot-sep::before`
-  on a wrapper that is not a link — do not put `.foot-sep` on a link).
+  on a wrapper that is not a link — do not put `.foot-sep` on a link),
+  `.table-scroll` (keyboard-focusable wrapper that scrolls a wide
+  `.legal-table` sideways), `.subhead` (subheading inside a clause
+  section).
 - The site is light-only: no dark mode, no theme toggle, and no
   `prefers-color-scheme: dark` overrides — don't add any.
 - Reduced motion: any animation/transition must be guarded so
@@ -409,7 +414,10 @@ the FAQ's trial answer edits that bullet's trial sentences too. Trial change:
 also edit trial sentence (30 days, no card) under "What you sell", Partners
 page `partners/index.html`. Trial change also edits questionnaire page
 `products/compliance/security-questionnaires/`: section 04 trial sentences,
-trial FAQ answer (visible and JSON-LD). Compliance price change
+trial FAQ answer (visible and JSON-LD). Trial change also edits `How to use`
+sheet of published workbook
+`products/compliance/iso-27001-statement-of-applicability-template/iso-27001-soa-template.xlsx`
+(states "30 day trial"). Compliance price change
 also edits the Framework page `products/compliance/iso-27001/`: its meta
 description and `og:description` (which state the €999 fee and equal the
 JSON-LD `description`), its Pricing and trial section (which states the €999 fee), its FAQ cost

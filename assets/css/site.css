@@ -789,6 +789,13 @@ main { flex: 1; }
   .legal-table th { font-size: 10px; letter-spacing: 0; }
 }
 
+/* ---------- wide table and downloads on a resource page ---------- */
+.subhead { font-size: 20px; margin: 32px 0 12px; }
+.table-scroll { overflow-x: auto; margin-bottom: 30px; }
+/* six columns scroll sideways rather than squeeze */
+.table-scroll .legal-table { min-width: 880px; margin-bottom: 0; }
+#get-the-template .actions { margin-bottom: 30px; }
+
 /* ---------- resume / open-source tile grid ---------- */
 .tiles {
   display: grid;

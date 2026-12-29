@@ -1,0 +1,16 @@
+Control,Control title (from your copy of ISO/IEC 27001:2022),Necessary? (yes/no),Justification for inclusion,Implemented? (yes/no),Justification for exclusion,Owner (our addition),Evidence location (our addition),Last reviewed (our addition),Notes (our addition)
+A.5.15,Access control,yes,Risk R-04: unauthorized access to customer data in the production database.,yes,,CTO,"Quarterly access review, ticket folder 'Access reviews'",2026-10-01,
+A.5.19,Information security in supplier relationships,yes,Hosting and email suppliers process customer data. Customer contracts ask for supplier checks.,no,,Operations lead,,,"Treatment plan item T-07, due 2027-02-01"
+A.7.1,Physical security perimeters,no,,no,"No offices or server rooms in scope. Everyone works remotely, and hosting is with a supplier covered under A.5.19.",CTO,,2026-10-01,
+A.8.25,Secure development life cycle,yes,We build and ship our own SaaS product. Risk R-09: vulnerable code reaches production.,yes,,Lead developer,Pull request rules and release checklist,2026-10-01,
+A.8.32,Change management,yes,Risk R-11: an unreviewed change breaks invoicing for customers.,yes,,Lead developer,Release log,2026-10-01,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,

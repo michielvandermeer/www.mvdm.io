@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-29: The ISO 27001 Statement of Applicability template downloads without an email address
+The template page now offers the Excel file and the CSV as direct downloads, and each download is counted in Statistics. The email form stays, and is now only for an email when the template changes. The page also shows a worked example of eight Annex A controls for a fictional small SaaS company. The "How to use" sheet of the Excel file links to the public demo and to the 30 day trial.
+
 ## 2026-12-28: The Data Processing Agreement names messages, files and voice sent to xAI
 Section 10 of the Data Processing Agreement, in its first paragraph, now says the AI features send relevant content, such as messages, files, and voice, to xAI so those features can run. The rest of the agreement is unchanged. The effective date of the Data Processing Agreement is 28 December 2026.
 
