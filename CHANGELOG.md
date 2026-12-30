@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-30: The DPA and the Privacy Notice say a Request can hold the organisation's name
+The Data Processing Agreement, in the mvdm.io Statistics entry, and the Privacy Notice, section 5, now list "the id and name of the user's organisation" among what Statistics stores for a Request, where they listed only the id. The sentences about App views, Clicks, and Track events are unchanged. The effective date of the Data Processing Agreement and the Privacy Notice is 30 December 2026.
+
 ## 2026-12-29: The Partners page gives the MCP server URL
 The "What you sell" section of `/partners/` called `https://compliance.mvdm.io/agents` the Compliance MCP. It now states that the MCP server URL is `https://compliance.mvdm.io/mcp`, and links the setup guides by name.
 
