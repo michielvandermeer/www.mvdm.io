@@ -1,5 +1,8 @@
 # Changelog
 
+## 2027-01-01: The Statistics page names Android and iOS apps as a source
+The Statistics Landing page, the homepage's Statistics card, and the Statistics line in llms.txt now name Android and iOS apps built with Kotlin Multiplatform as a fourth source, next to websites, web apps, and servers. Section 01 says how an app adds the SDK from Maven Central and what it sends. The price and the trial did not change.
+
 ## 2026-12-30: The DPA and the Privacy Notice say a Request can hold the organisation's name
 The Data Processing Agreement, in the mvdm.io Statistics entry, and the Privacy Notice, section 5, now list "the id and name of the user's organisation" among what Statistics stores for a Request, where they listed only the id. The sentences about App views, Clicks, and Track events are unchanged. In the first paragraph of section 5, the list of what first-party request analytics captures now includes "the id and name of the account they are working in". The effective date of the Data Processing Agreement and the Privacy Notice is 30 December 2026.
 

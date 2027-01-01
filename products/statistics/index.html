@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Statistics: Raw Usage Data for Websites and Web Apps | mvdmio</title>
-<meta name="description" content="Statistics collects page views, clicks, and requests from your website, web app, and servers, and hands you the raw records to query. No data is sent to Google.">
+<title>Statistics: Raw Usage Data for Websites and Apps | mvdmio</title>
+<meta name="description" content="Statistics collects page views, clicks, and requests from your website, web app, Android and iOS apps, and servers, and hands you the raw records to query. No data is sent to Google.">
 <link rel="canonical" href="https://mvdm.io/products/statistics/">
 <meta property="og:title" content="Statistics | mvdmio">
-<meta property="og:description" content="Statistics collects page views, clicks, and requests from your website, web app, and servers, and hands you the raw records to query. No data is sent to Google.">
+<meta property="og:description" content="Statistics collects page views, clicks, and requests from your website, web app, Android and iOS apps, and servers, and hands you the raw records to query. No data is sent to Google.">
 <meta property="og:url" content="https://mvdm.io/products/statistics/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://mvdm.io/assets/share-cards/products/statistics.png">
@@ -28,7 +28,7 @@
     "name": "mvdmio",
     "url": "https://mvdm.io/"
   },
-  "description": "Statistics collects page views, clicks, and requests from your website, web app, and servers, and hands you the raw records to query. No data is sent to Google.",
+  "description": "Statistics collects page views, clicks, and requests from your website, web app, Android and iOS apps, and servers, and hands you the raw records to query. No data is sent to Google.",
   "applicationCategory": "BusinessApplication",
   "offers": [
     {
@@ -111,7 +111,7 @@
     <div>
       <p class="eyebrow">mvdmio · Statistics</p>
       <h1>Every page view, click, and request, yours to query.</h1>
-      <p class="aud">For teams that run a website or a signed-in web app and want their raw usage records to query with their own AI agent or load into their own reports, without sending them to Google.</p>
+      <p class="aud">For teams that run a website, a signed-in web app, or an Android or iOS app and want their raw usage records to query with their own AI agent or load into their own reports, without sending them to Google.</p>
       <p class="sub">Statistics is hosted by mvdmio at statistics.mvdm.io. It keeps every page view, click, event your app names, and server request as a record of its own, and hands each one back to you. Neither of its scripts sets a cookie, and no data is sent to Google.</p>
       <div class="actions">
         <a class="btn" href="https://statistics.mvdm.io">Get started</a>
@@ -149,7 +149,7 @@
 
   <section class="strip"><div class="wrap strip-inner">
     <span>Page views</span><span>App views and clicks</span><span>Named events</span><span>Server requests</span>
-    <span>Raw export</span><span>Export to your bucket</span><span>AI agent access</span><span>Hosted by mvdmio</span>
+    <span>Android and iOS apps</span><span>Raw export</span><span>Export to your bucket</span><span>AI agent access</span><span>Hosted by mvdmio</span>
   </div></section>
 
   <div class="wrap">
@@ -157,39 +157,44 @@
       <div class="clause"><span class="num mono">01</span><h2>One record for everything your website, app, and servers send</h2></div>
       <div class="duo">
         <div>
-          <p class="sub">Statistics takes records from three places, and one project can take all three.</p>
+          <p class="sub">Statistics takes records from four places, and one project can take all four.</p>
           <ul class="list">
             <li>A public website adds one script tag. It sends a page view for each page someone reads, and a conversion when they do what your site counts as success, such as signing up. It sets no cookie and keeps no visitor identifier. Statistics drops page views from known crawlers and data center addresses.</li>
             <li>A signed-in web app adds another script tag, or the <code>@mvdmio/statistics</code> npm package. It sends an app view for each page, a click with the element that was clicked, and the events your code names, such as "Order placed". Each one carries the signed-in user's id.</li>
+            <li>An Android or iOS app built with Kotlin Multiplatform adds the <code>io.mvdm.statistics:statistics-client-kmp</code> package from Maven Central. It sends an app view for each screen, named by its route such as <code>/orders/12</code>, and the events your code names. Each one carries the signed-in user's id and the app's version. While the phone is offline, the package keeps up to 1,000 records for 7 days and sends them once it is back online.</li>
             <li>A server installs the <code>mvdmio.Statistics.Client</code> NuGet package for .NET, or calls the HTTP API from any language. It sends each authenticated request with its response time and your own tags. It can also send named events, and the names and fields of your users and the customers they work for.</li>
           </ul>
         </div>
         <figure class="frame">
-          <svg class="ill" viewBox="0 0 320 176" role="img" aria-label="A website, a web app, and a server each sending records into one Statistics project, illustrative">
+          <svg class="ill" viewBox="0 0 320 229" role="img" aria-label="A website, a web app, an Android or iOS app, and a server each sending records into one Statistics project, illustrative">
             <g font-family="IBM Plex Mono, monospace" font-size="9.5" text-anchor="middle">
               <g fill="#fff" stroke="#dcd8ca">
                 <rect x="16" y="20" width="92" height="34" rx="4"/>
                 <rect x="16" y="73" width="92" height="34" rx="4"/>
                 <rect x="16" y="126" width="92" height="34" rx="4"/>
+                <rect x="16" y="179" width="92" height="34" rx="4"/>
               </g>
-              <rect x="212" y="36" width="92" height="108" rx="4" fill="var(--acc)" opacity=".15"/>
+              <rect x="212" y="36" width="92" height="161" rx="4" fill="var(--acc)" opacity=".15"/>
               <g fill="#47584f">
                 <text x="62" y="41">website</text>
                 <text x="62" y="94">web app</text>
-                <text x="62" y="147">server</text>
+                <text x="62" y="147">mobile app</text>
+                <text x="62" y="200">server</text>
               </g>
-              <text x="258" y="94" fill="#0e3b2e">project</text>
+              <text x="258" y="120" fill="#0e3b2e">project</text>
             </g>
             <g stroke="var(--acc)" stroke-width="1.5" fill="none">
-              <path d="M108 37 H160 V62 H211"/>
-              <path d="M108 90 H211"/>
-              <path d="M108 143 H160 V118 H211"/>
-              <path d="M204 58 L211 62 L204 66"/>
-              <path d="M204 86 L211 90 L204 94"/>
-              <path d="M204 114 L211 118 L204 122"/>
+              <path d="M108 37 H160 V75 H211"/>
+              <path d="M108 90 H160 V103 H211"/>
+              <path d="M108 143 H160 V130 H211"/>
+              <path d="M108 196 H160 V158 H211"/>
+              <path d="M204 71 L211 75 L204 79"/>
+              <path d="M204 99 L211 103 L204 107"/>
+              <path d="M204 126 L211 130 L204 134"/>
+              <path d="M204 154 L211 158 L204 162"/>
             </g>
           </svg>
-          <figcaption><span>three sources</span><span>one project</span></figcaption>
+          <figcaption><span>four sources</span><span>one project</span></figcaption>
         </figure>
       </div>
     </section>
@@ -279,10 +284,10 @@
       <div class="ledger">
         <h2>Plain pricing</h2>
         <div class="row"><span>Statistics annual licence</span><span class="dots"></span><span>included</span></div>
-        <div class="row"><span>Website, web app &amp; server tracking</span><span class="dots"></span><span>included</span></div>
+        <div class="row"><span>Website, web app, mobile app &amp; server tracking</span><span class="dots"></span><span>included</span></div>
         <div class="row"><span>REST export, daily bucket export &amp; AI agent access</span><span class="dots"></span><span>included</span></div>
         <div class="row"><span>Reports and dashboards</span><span class="dots"></span><span>included</span></div>
-        <div class="row"><span>NuGet client, npm package &amp; script tags</span><span class="dots"></span><span>included</span></div>
+        <div class="row"><span>NuGet client, npm package, mobile SDK &amp; script tags</span><span class="dots"></span><span>included</span></div>
         <div class="row"><span>Projects</span><span class="dots"></span><span>unlimited</span></div>
         <div class="row total"><span>Per year, excl. <span data-tax>VAT</span></span><span class="dots"></span><span><span data-currency>€</span>999</span></div>
         <div class="actions">
