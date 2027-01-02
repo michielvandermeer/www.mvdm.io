@@ -215,12 +215,14 @@ published, and lists every comment it finds in one run. See
    and `og:image:alt` uses ": " in place of a dash, because screen readers say
    "vertical bar" for "|". `og:image:alt` is built from the hero `.eyebrow`
    text with " · " replaced by a single space, then ": ", then the `<h1>` text
-   with any markup such as `<em>` removed. Two exceptions. The homepage:
+   with any markup such as `<em>` removed. Three exceptions. The homepage:
    its `og:image:alt` is its `og:title` with " | " replaced by ": ", because
    the deploy draws the homepage card from `og:title`. Questionnaire page
    (`products/compliance/security-questionnaires/`): eyebrow as above, ": ",
    then page name in `<title>`, not `<h1>`; change to eyebrow or `<title>`
-   updates it. A change to a page's
+   updates it. Compliance Landing page (`products/compliance/`):
+   "mvdmio Compliance: " then eyebrow text, not `<h1>`. Change to eyebrow updates
+   it, change to `<h1>` does not. A change to a page's
    `<h1>` or `.eyebrow` updates its `og:image:alt` in the same change.
    The `og:description` mirrors this page's meta
    description, `og:url` its canonical, and its `og:image` path
@@ -349,11 +351,16 @@ Compliance is billed per Framework. Its Landing page hero holds the
 Flagship band as a headline — one literal string in `<p class="fee"
 id="price">…`. The Compliance ledger lists every distinct Framework fee
 and may repeat the Flagship figure; it has no organisation-total row. The
-homepage Flagship fee line uses that same Flagship-band headline and may
+homepage Flagship fee line names the Flagship-band Frameworks that paragraph A
+(below) does not, as "also" at that fee, and may
 add one sentence giving a "from" price for the other Frameworks. That
 "from" price equals the lowest Framework fee on the Compliance Landing
 page ledger (€199 today), so a fee change keeps the two in step. The line
 lists no cheaper band individually and names no AI credit amount.
+
+Homepage and Compliance Landing page heroes both carry paragraph A directly
+under `<h1>`: ISO 27001 and SOC 2 at €999, unlimited users, 30 days with no
+card.
 
 Every other Product states a single price in its hero price line (`<p
 class="fee" id="price">…`; business Products: "€999 / year, excl. VAT";
@@ -413,15 +420,17 @@ by fee, not by band row, so NIS2 stands with the other €999 Frameworks there a
 in `llms.txt`'s Compliance bullet; its billing answer states no fee.
 
 The homepage mentions each Product's price **at most once** (Compliance in
-the hero fee line, Translation Tools in its clause tail, the other four on
+the hero, split over paragraph A and the fee line with each Framework named
+once, Translation Tools in its clause tail, the other four on
 their cards). Prices are hand-written against what's actually configured
 in Stripe; there is no page-load fetch and no sync. A later Compliance
-price change edits the hero, the band table, the matching `Offer` in the
+price change edits the hero, paragraph A on both pages, the band table, the matching `Offer` in the
 page's JSON-LD block, the FAQ's cost answer (in the visible FAQ and in the
 JSON-LD), the three fee tiers in `llms.txt`'s Compliance bullet, the fee rows on `pricing/index.html`, and at most the homepage Flagship line. A change to
 the FAQ's trial answer edits that bullet's trial sentences too. Trial change:
 also edit trial sentence (30 days, no card) under "What you sell", Partners
-page `partners/index.html`. Trial change also edits questionnaire page
+page `partners/index.html`. Trial change also edits paragraph A on both pages
+(`index.html`, `products/compliance/index.html`). Trial change also edits questionnaire page
 `products/compliance/security-questionnaires/`: section 04 trial sentences,
 trial FAQ answer (visible and JSON-LD). Trial change also edits `How to use`
 sheet of published workbook

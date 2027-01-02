@@ -1,5 +1,8 @@
 # Changelog
 
+## 2027-01-02: The homepage and the Compliance page lead with the published price
+The headline on `/` and `/products/compliance/` is now "Compliance software with the price on the page." Directly under it, both pages state that ISO 27001 and SOC 2 are €999 per framework per year, excl. VAT, with unlimited users and 30 days to try without a credit card or a sales call. A shorter line on overlapping frameworks follows, with the access control example. The homepage price line under the buttons now names only the other frameworks. The Compliance page's old headline is now the small label above the new one. The prices, the trial, the page titles and the descriptions did not change.
+
 ## 2027-01-01: The Statistics page names Android and iOS apps as a source
 The Statistics Landing page, the homepage's Statistics card, and the Statistics line in llms.txt now name Android and iOS apps built with Kotlin Multiplatform as a fourth source, next to websites, web apps, and servers. Section 01 says how an app adds the SDK from Maven Central and what it sends. The price and the trial did not change.
 
